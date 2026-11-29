@@ -1,0 +1,10 @@
+target/
+saved-courses.json
+saved-courses.xlsx
+session.json
+*.session.json
+.idea/
+*.iml
+.classpath
+.project
+.settings/
